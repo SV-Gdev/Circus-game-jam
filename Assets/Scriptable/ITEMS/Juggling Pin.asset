@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8055722bdcb06c44386473894a520a79, type: 3}
+  m_Name: Juggling Pin
+  m_EditorClassIdentifier: Assembly-CSharp::ThrowableItemData
+  itemName: JugglingPin
+  itemPrefab: {fileID: 993162652227142134, guid: de18ec1b7ae17dc4abb1a819fbd9456e, type: 3}
+  gripType: 0
+  gripForwardPadding: 0.04
+  manualGripOffset: {x: 0, y: 0, z: 0}
+  useCustomPoseOffsets: 0
+  carryPosOffset: {x: 0.07, y: 0.05, z: 0.14}
+  carryEuler: {x: -28, y: 0, z: -8}
+  windUpBackOffset: {x: 0.05, y: 0.18, z: -0.14}
+  windUpEuler: {x: -45, y: 0, z: 0}
+  throwImpulsePos: {x: 0, y: 0.06, z: 0.24}
+  throwPitchSnap: 35
+  baseDamage: 25
+  minImpactSpeed: 3.5
+  useCustomThrowStats: 0
+  throwSpeedMultiplier: 1
+  damageMultiplier: 1

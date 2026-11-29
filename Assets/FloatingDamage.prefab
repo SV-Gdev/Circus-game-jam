@@ -184,7 +184,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FloatingDamagePopup
   damageText: {fileID: 8223507302793889417}
   floatSpeed: 1.4
-  lifetime: 10
+  lifetime: 2
   randomSpread: {x: 0.35, y: 0.25, z: 0.2}
   normalDamageColor: {r: 0, g: 0, b: 0, a: 1}
   enableDebugLogs: 1

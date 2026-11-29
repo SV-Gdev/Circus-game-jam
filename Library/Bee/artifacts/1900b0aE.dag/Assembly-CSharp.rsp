@@ -406,7 +406,9 @@
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
 "Assets/Enemy/CircusEnemyBehavior.cs"
+"Assets/Menu/MenuManager.cs"
 "Assets/MonkeyA/MonkeyArmAnimator.cs"
+"Assets/MonkeyA/MonkeyArmAnimatorBridge.cs"
 "Assets/MonkeyC/CircusEnemyTarget.cs"
 "Assets/MonkeyC/MonkeyCombatInterfaces.cs"
 "Assets/MonkeyC/MonkeyThrowController.cs"
@@ -418,6 +420,8 @@
 "Assets/MonkeyStateMachine/MonkeyJumpListener.cs"
 "Assets/MonkeyStateMachine/MonkeyStateMachine.cs"
 "Assets/MonkeyStateMachine/MonkeyStateMachineBase.cs"
+"Assets/Scriptable/ScriptableThrowableProp.cs"
+"Assets/Scriptable/ThrowableItemData.cs"
 "Assets/UI/DamagePopupSpawner.cs"
 "Assets/UI/FloatingDamagePopup.cs"
 -langversion:9.0
